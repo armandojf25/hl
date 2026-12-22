@@ -261,7 +261,6 @@
       ],
       "groupName": "Rust dependencies",
       "groupSlug": "rust-dependencies",
-      "prConcurrentLimit": 3,
       "separateMinorPatch": false,
       "groupSingleUpdates": true
     },
